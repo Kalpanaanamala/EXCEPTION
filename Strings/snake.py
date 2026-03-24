@@ -1,0 +1,8 @@
+snake = 1
+while True:
+    print("🐍" * snake)
+    move = input("Press enter to move snake or type exit:")
+    if move == "exit":
+        break
+    snake += 1
+    
